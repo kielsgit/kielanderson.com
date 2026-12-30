@@ -365,6 +365,39 @@
         <a class="secondary" href="https://github.com/kielsgit/rack_inventory_collector" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
       </div>
     </section>
+    <section class="about project">
+      <p class="about-label">Project</p>
+      <h2>Procurement to DCIM Sync</h2>
+      <p class="stack">Python &middot; REST APIs &middot; FastAPI mock server &middot; Streamlit &middot; pytest</p>
+      <p>
+        Turns approved purchase orders into planned assets in the DCIM, so nobody retypes a PO into an
+        asset record. It reads orders from Oracle Fusion or Coupa, makes one asset per physical unit with
+        its serial number and PO, and creates them in Nlyte or Sunbird dcTrack. It can be run again
+        without creating duplicates.
+      </p>
+      <img src="images/procurement-to-dcim.jpg"
+           alt="Procurement to DCIM Sync: 7 purchase orders read from Oracle Fusion and 14 assets created in Nlyte"
+           loading="lazy" />
+      <p class="stack">Built AI-assisted. Runs on mock data against a mock server, not yet against live systems.</p>
+      <div class="project-links">
+        <a href="https://github.com/kielsgit/procurement_to_dcim_sync" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+      </div>
+    </section>
+    <section class="about project">
+      <p class="about-label">Project</p>
+      <h2>Colo Power vs Contract Limit</h2>
+      <p class="stack">Python &middot; Equinix SmartView API &middot; Google Sheets &middot; AI agent workflow</p>
+      <p>
+        Which colocation cages are close to their contracted power limit, and when will they reach it?
+        It compares each cage&rsquo;s draw and 7-day peak with its contractual kVA, forecasts when it will
+        cross 80%, 90% and 100%, and ranks the sites that need action. Code does the math; an AI agent
+        writes the recommendations from it.
+      </p>
+      <p class="stack">Built AI-assisted. Runs on sample data, not yet against a live account.</p>
+      <div class="project-links">
+        <a href="https://github.com/kielsgit/colo_power_vs_contract" target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+      </div>
+    </section>
   </main>
 
   <footer>
